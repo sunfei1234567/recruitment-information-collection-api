@@ -12,10 +12,5 @@
       "src": "/(.*)",
       "dest": "apply.js"
     }
-  ],
-  "env": {
-    "QQ_EMAIL": "@qq_email",
-    "QQ_AUTH_CODE": "@qq_auth_code",
-    "TARGET_EMAIL": "@target_email"
-  }
+  ]
 }
