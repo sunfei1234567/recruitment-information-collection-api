@@ -4,6 +4,7 @@
   "description": "Job application email API with QQ SMTP",
   "main": "apply.js",
   "scripts": {
+    "build": "echo 'Build completed'",
     "dev": "vercel dev",
     "deploy": "vercel --prod"
   },
@@ -12,6 +13,6 @@
     "formidable": "^3.5.1"
   },
   "engines": {
-    "node": "18.x"
+    "node": "20.x"
   }
 }
