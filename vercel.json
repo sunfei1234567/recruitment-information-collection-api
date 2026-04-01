@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "job-application-api",
+  "builds": [
+    {
+      "src": "apply.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "apply.js"
+    }
+  ],
+  "env": {
+    "QQ_EMAIL": "@qq_email",
+    "QQ_AUTH_CODE": "@qq_auth_code",
+    "TARGET_EMAIL": "@target_email"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "job-application-api",
+  "version": "1.0.0",
+  "description": "Job application email API with QQ SMTP",
+  "main": "apply.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.7",
+    "formidable": "^3.5.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
